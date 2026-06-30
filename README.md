@@ -1,6 +1,6 @@
 # inask-docker
 
-Innask（社内FAQ自動生成・検索ツール）のデモ環境を立ち上げるための Docker 設定リポジトリです。
+inask（社内FAQ自動生成・検索ツール）のデモ環境を立ち上げるための Docker 設定リポジトリです。
 
 ---
 
@@ -132,7 +132,7 @@ docker compose exec app npm install && docker compose exec app npm run build
 
 ## 使い方
 
-詳しい使い方は [Innask の README](https://github.com/kannakimura/inask) を参照してください。
+詳しい使い方は [inask の README](https://github.com/kannakimura/inask) を参照してください。
 
 ---
 
